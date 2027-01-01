@@ -1,5 +1,8 @@
-# Dependencies
+# Dependencies / accidental lockfiles (no runtime npm deps)
 node_modules/
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
 
 # Local scratch & screenshots
 test-embed.html
