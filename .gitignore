@@ -1,8 +1,32 @@
-test-embed.html
+# Dependencies
 node_modules/
+
+# Local scratch & screenshots
+test-embed.html
 shots/
+*.local.html
+
+# OS junk
 .DS_Store
 Thumbs.db
-*.log
+Desktop.ini
+
+# Editor / IDE
 .idea/
 .vscode/
+*.swp
+*~
+
+# Logs & env
+*.log
+.env
+.env.*
+!.env.example
+
+# Hosting caches (local CLI)
+.vercel/
+.netlify/
+.cache/
+dist/
+build/
+out/
